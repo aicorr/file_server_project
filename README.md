@@ -45,8 +45,8 @@ You will need `gcc` and `make` (or just `gcc`) installed on a Linux-based system
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-    cd YOUR_REPO_NAME
+    git clone https://github.com/aicorr/file_server_project.git
+    cd file_server_project
     ```
 
 2.  **Compile the Server and Client:**
@@ -68,7 +68,7 @@ You will need `gcc` and `make` (or just `gcc`) installed on a Linux-based system
     ```
     Ensuring server directory 'server_files' exists.
     Server socket created.
-    Bind successful on port 9001.
+    Bind successful on port 9250.
     Server listening for connections...
     ```
 
@@ -82,7 +82,7 @@ You will need `gcc` and `make` (or just `gcc`) installed on a Linux-based system
 
 ```
 $ ./client
-Connected to file server at 127.0.0.1:9001
+Connected to file server at 127.0.0.1:9250
 --- File Server Client ---
 Commands:
   list                            - List files on server.
